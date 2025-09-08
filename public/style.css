@@ -1,0 +1,67 @@
+utama {
+    margin: 40px;
+    margin-top: 0;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+body {
+    margin: 40px;
+    margin-top: 10px;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+}
+.nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 0;
+}
+.nav navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.nav navbar a {
+    text-decoration: none;
+    color: black;
+}
+.nada {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+button {
+    width: 100px;
+    height: 45px;
+    border-radius: 10px;
+}
+button:hover {
+    cursor: pointer;
+}
+button p {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+h1 {
+    font-size: 60px;
+    margin-bottom: 0;
+}
+.data {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 0;
+}
+.poto {
+    width: 50%;
+}
+.poto img {
+    width: 600px;
+    height: 600px;
+    margin-left: 60px;
+}
